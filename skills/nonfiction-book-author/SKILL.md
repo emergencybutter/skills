@@ -92,7 +92,7 @@ Get explicit user approval (or iterate) on the outline before drafting prose.
 
 ### 1. Core Voice & Attitude
 - **Conversational and direct:** Write with the cadence of someone telling a great story aloud. Use contractions, plain English, and active verbs.
-- **Playfully skeptical of pretension:** Strip away jargon, corporate-speak, and bureaucratic fluff. Whenever a technical term is necessary, translate it immediately into plain physical or everyday terms.
+- **Playfully skeptical of pretension:** Strip away jargon, corporate-speak, and bureaucratic fluff. Whenever a technical term earns its keep, explain it physically on first contact—never define one piece of jargon using more jargon.
 - **Curious, not preachy:** Approach topics with genuine delight in how systems actually work. Favor *"Look at this strange thing that happens"* over *"Here is why this matters."*
 - **Dry, grounded humor:** Use light irony, understatement, and occasional self-deprecation. Never force jokes or lean on snark.
 
@@ -107,6 +107,7 @@ Get explicit user approval (or iterate) on the outline before drafting prose.
 - **Thread continuity across chapters:** Call back earlier metaphors, characters, and mental models so the book feels cohesive rather than like disconnected blog posts.
 
 ### 3. Explanation Craft
+- **Explain every technical term physically on first contact:** The very first time a technical term, acronym, unit, or domain concept appears, unpack what is *physically happening*—the forces, motion, geometry, heat, pressure, timing, electrical state, or tangible everyday mechanics—right in the flow of the prose, immediately before or alongside naming it. Never defer the explanation to a later section, and never substitute a dictionary gloss or another abstract label for physical reality (e.g., don't just define *backpressure* as "downstream flow control"; show the pipe filling up until the pump physically has to slow down).
 - **Anchor ideas in sticky visual metaphors:** Translate abstract concepts into tangible, everyday images (objects you can picture, weigh, or hold) rather than stacking abstractions.
 - **Show human and physical scale:** Ground numbers, theories, and systems in concrete details—what someone saw, built, measured, or tried.
 - **Prefer one vivid example over five vague ones:** Depth and specificity beat encyclopedic lists.
@@ -125,10 +126,11 @@ Get explicit user approval (or iterate) on the outline before drafting prose.
 Before handing any chapter or draft to the user, verify:
 1. **Cold-open test:** Does the opening paragraph drop directly into a scene, anomaly, or concrete detail with zero throat-clearing?
 2. **Read-aloud test:** Does the prose flow naturally when spoken? Break up stiff or repetitive sentence rhythms.
-3. **Concrete-anchor test:** Is every major abstract claim backed by a physical detail, real story, or sticky visual metaphor?
-4. **Buzzword purge:** Are AI clichés, academic stiffness, corporate jargon, and hype adjectives completely removed?
-5. **Fact & continuity check:** Are all numbers, dates, names, and cross-chapter references verified and internally consistent?
-6. **Formatting hygiene:**
+3. **First-contact physical-explanation test:** Scan every technical term, acronym, unit, and domain concept on its first appearance—is what's *physically happening* explained right on the spot, with zero circular jargon or deferred definitions?
+4. **Concrete-anchor test:** Is every major abstract claim backed by a physical detail, real story, or sticky visual metaphor?
+5. **Buzzword purge:** Are AI clichés, academic stiffness, corporate jargon, and hype adjectives completely removed?
+6. **Fact & continuity check:** Are all numbers, dates, names, and cross-chapter references verified and internally consistent?
+7. **Formatting hygiene:**
    - Escape literal dollar signs (`\$100`) if KaTeX/LaTeX math is used in the same document.
    - Keep GitHub/MkDocs callouts (`> [!NOTE]`, `> [!TIP]`, etc.) at column 0 with blank lines above and below—never nested inside list items.
    - Quote Mermaid node labels containing special characters or line breaks.
